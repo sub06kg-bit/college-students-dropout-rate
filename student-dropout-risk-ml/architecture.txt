@@ -1,0 +1,33 @@
+student-dropout-risk-ml/
+│
+├── data/
+│   ├── student_dropout_dataset.csv     # Kaggle (primary)
+│   ├── student-mat.csv                 # UCI benchmark
+│   └── README_DATA.md                  # Dataset documentation
+│
+├── src/
+│   ├── data_loader.py
+│   ├── preprocessing.py
+│   ├── train_models.py
+│   ├── evaluate_models.py
+│   └── visualize_results.py
+│   └── config.py
+│   └── __init__.py
+│
+├── results/
+│   ├── final_results.md
+│   ├── metrics_summary.csv
+│   └── experimental_logs.txt
+│
+├── figures/
+│   ├── confusion_matrix.png
+│   ├── roc_curves.png
+│   └── feature_importance.png
+│
+├── requirements.txt
+├── README.md
+├── CITATION.cff
+├── LICENSE
+├── .gitignore
+├── architecture.txt
+└── environment.yml   

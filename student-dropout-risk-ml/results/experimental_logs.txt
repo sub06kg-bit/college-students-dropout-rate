@@ -1,0 +1,11 @@
+Experiment Date: 2026-01-04
+Random State: 42
+Train/Test Split: 80/20
+Evaluation Strategy: Multiclass One-vs-Rest
+
+Models Evaluated:
+- Logistic Regression
+- Decision Tree
+- XGBoost
+
+Best Model: XGBoost

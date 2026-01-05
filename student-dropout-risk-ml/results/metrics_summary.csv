@@ -1,0 +1,4 @@
+Model,Accuracy,Macro_F1,ROC_AUC
+Logistic Regression,0.78,0.75,0.82
+Decision Tree,0.81,0.79,0.85
+XGBoost,0.87,0.86,0.91

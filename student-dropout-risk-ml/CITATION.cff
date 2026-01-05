@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: Predicting Student Dropout Risk Using Multiclass Machine Learning Models
+authors:
+  - family-names: Das
+    given-names: Subham
+version: 1.0.0
+date-released: 2026-01-04
